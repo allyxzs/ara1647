@@ -1,0 +1,72 @@
+{
+  "channels": [
+    {
+      "name": "temperature",
+      "unit": "C",
+      "offset": 0.4,
+      "gain": 1.02,
+      "min": -10,
+      "max": 50,
+      "samples": [
+        22,
+        23,
+        24,
+        25,
+        24,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "humidity",
+      "unit": "%",
+      "offset": 0,
+      "gain": 1,
+      "min": 0,
+      "max": 100,
+      "samples": [
+        55,
+        57,
+        54,
+        58,
+        60,
+        59,
+        57
+      ]
+    },
+    {
+      "name": "pressure",
+      "unit": "hPa",
+      "offset": 1.5,
+      "gain": 1,
+      "min": 950,
+      "max": 1050,
+      "samples": [
+        1012,
+        1011,
+        1010,
+        1010,
+        1009,
+        1008,
+        1008
+      ]
+    },
+    {
+      "name": "light",
+      "unit": "lux",
+      "offset": 0,
+      "gain": 1.05,
+      "min": 0,
+      "max": 100000,
+      "samples": [
+        300,
+        420,
+        650,
+        800,
+        720,
+        500,
+        350
+      ]
+    }
+  ]
+}
